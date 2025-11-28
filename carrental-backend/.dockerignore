@@ -1,0 +1,10 @@
+target/
+*.log
+*.tmp
+.DS_Store
+.git
+.gitignore
+README.md
+.mvn/wrapper/maven-wrapper.jar
+src/test/
+node_modules
